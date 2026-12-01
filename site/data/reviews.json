@@ -647,5 +647,27 @@
       }
     ],
     "collectionHealth": "Scheduled run 45695134017 succeeded through collection, deployment and health checks. All three datasets last succeeded November 25 at 20:27:34 UTC and retain the two-address exclusion policy. No November 26 scheduled run was visible yet; samples are less than one day old. No duplicate collection requests, credit-consuming audit or refrigeration-device access were performed."
+  },
+  {
+    "date": "2026-12-01",
+    "checkedAt": "2026-12-01T23:47:37Z",
+    "outcome": "Reviewed coverage since November 26; no verified later major refrigeration-disruption wave found. Added CERT-FR’s December 1 alert closure and its explicit warning that closure does not mean the threat has ended. Danfoss’s legacy advisory now acknowledges reports of active exploitation of CVE-2026-127057; it supplies no new incident dates or victim details. CERT-EU’s December 1 November brief is retrospective. Danfoss and CISA still describe 5.5.x as planned for CVE-2026-129713; no released fix was established. CISA KEV still lists the same three older Danfoss flaws added November 25. Midnight Blue’s six-finding mapping and VulnCheck’s November 12–13 canary observations remain unchanged. Updated research coverage; incident dates, counter and editorial No were preserved.",
+    "newMajorAttackFound": false,
+    "updatedResearchCoverage": true,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.cert.europa.eu/publications/threat-intelligence/cb26-12/pdf",
+      "https://www.enisa.europa.eu/news/joint-statement-on-cyber-incidents-in-refrigeration-systems-across-the-eu",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2026-12-01/",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2026-12-02/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+      "https://www.midnightblue.nl/blog/multiple-rce-danfoss-aksm800a",
+      "https://www.vulncheck.com/blog/copeland-xweb-evo-unauthenticated-root",
+      "https://www.coolworld-rentals.com/news/cybersecurity-update"
+    ],
+    "sourceAccess": "CERT-FR, CERT-EU, ENISA, Midnight Blue, Coolworld and official CISA JSON were read directly. Danfoss’s complete indexed official advisory text was reviewed; direct retrieval of the legacy advisory returned HTTP 403. VulnCheck was read through the web tool after direct HTTPS returned HTTP 403. Alert closure and retrospective publication dates were not treated as new attack dates or assurances of safety.",
+    "collectionHealth": "Scheduled run 46541843054 succeeded through collection, deployment and health checks. All three datasets last succeeded December 1 at 00:02:40 UTC and retain the two-address exclusion policy; snapshots are less than one day old. Prior scheduled runs visible for November 26–29 also succeeded. No duplicate collection requests, credit-consuming audit or refrigeration-device access were performed."
   }
 ]
