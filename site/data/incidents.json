@@ -188,5 +188,30 @@
         "url": "https://securityscorecard.com/blog/a-dish-served-lukewarm-the-refrigerator-botnet/"
       }
     ]
+  },
+  {
+    "id": "slovenia-tolmin-2026-11",
+    "date": "2026-11-26",
+    "dateLabel": "26 November 2026",
+    "reportedAt": "2026-11-26",
+    "location": "Slovenia · KZ Tolmin cooperative",
+    "title": "Cooling settings altered at a Slovenian food cooperative",
+    "summary": "KZ Tolmin’s director told 24ur that staff found altered refrigeration settings at its Salamerija Alpija plant, slaughterhouse and one shop. One freezer setpoint was raised to 100°C and other settings to 20°C; these were target settings, not measured temperatures. Staff isolated the controls and used manual settings; no stock spoilage was reported. A 24ur follow-up quoted police investigating unauthorized access to remote refrigeration controls, while SI-CERT confirmed receipt of an incident report to Lider. The controller vendor, access method and any link to the earlier European attacks remain unconfirmed. This contained incident at one cooperative does not establish a substantial new wave.",
+    "classification": "Reported attack · contained",
+    "major": false,
+    "sources": [
+      {
+        "name": "24ur · 26 Nov victim interview and police follow-up",
+        "url": "https://www.24ur.com/novice/slovenija/hekerski-napad-na-hladilnike.html"
+      },
+      {
+        "name": "24ur · 27 Nov isolation and manual control follow-up",
+        "url": "https://www.24ur.com/novice/slovenija/kibernetski-napadi.html"
+      },
+      {
+        "name": "Lider · 27 Nov SI-CERT confirms incident report",
+        "url": "https://lider.si/kz-tolmin-s-164-zaposlenimi-prijavila-kibernetski-incident-v-hladilnikih-si-cert-svetuje-15-ukrepov/"
+      }
+    ]
   }
 ]
