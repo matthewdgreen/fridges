@@ -711,5 +711,23 @@
     ],
     "sourceAccess": "Victim quotations and the police follow-up were read in original Slovenian reporting; SI-CERT TZ018 was read directly and does not itself name the cooperative or its controller. Lider quotes SI-CERT confirming receipt on November 26 while declining case details. Singapore’s advisory was read through direct HTTPS after web-tool retrieval failed. Danfoss’s complete indexed official advisory and official CISA JSON were reviewed. Setpoints were distinguished from actual temperatures; related guidance was not treated as device-vendor attribution.",
     "collectionHealth": "Scheduled run 47114614281 succeeded through collection, deployment and health checks. All three datasets last succeeded December 3 at 13:20:18 UTC and retain the two-address exclusion policy. No duplicate collection requests, credit-consuming audit or refrigeration-device access were performed."
+  },
+  {
+    "date": "2026-12-04",
+    "checkedAt": "2026-12-04T13:34:18Z",
+    "outcome": "No verified new refrigeration incident, later major wave or material correction found. Tolmin’s original victim and police reporting remains consistent with the November 26 contained entry; no controller vendor or campaign link is established. CERT-FR’s closure warning, ENISA’s November 1–2 wave dates and Singapore’s retrospective guidance remain unchanged. Danfoss and CISA still describe the 5.5.x fix as planned, while CISA’s December 3 KEV catalog retains the same three older Danfoss flaws added November 25. Incident dates, research notes, counter and editorial No were preserved.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://www.24ur.com/novice/slovenija/hekerski-napad-na-hladilnike.html",
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.enisa.europa.eu/news/joint-statement-on-cyber-incidents-in-refrigeration-systems-across-the-eu",
+      "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-019/",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2026-12-01/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    ],
+    "sourceAccess": "Listed incident reports, agency statements and official CISA JSON were read directly. Danfoss’s complete indexed official advisory text was reviewed. Retrospective reports and guidance were not treated as new incident dates; a planned fix was not treated as a released update.",
+    "collectionHealth": "Latest scheduled run 47114614281 succeeded through collection, deployment and health checks. All three datasets last succeeded December 3 at 13:20:18 UTC and retain the two-address exclusion policy. No December 4 scheduled run was visible yet; snapshots are about 24 hours old and within the site’s freshness threshold. No duplicate collection requests, credit-consuming audit or refrigeration-device access were performed."
   }
 ]
