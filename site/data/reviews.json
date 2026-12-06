@@ -762,5 +762,24 @@
         "sourceAccess": "The Record, Computing and Parliament were read through the web tool. The Grocer’s initial report date and introduction were available in indexed text; full retrieval failed. The BBC original also could not be fetched, so the empty-unit detail was checked against Computing’s accessible AIMS attribution. No refrigeration devices were accessed."
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "checkedAt": "2026-12-06T13:35:13Z",
+    "outcome": "No verified new refrigeration incident, later major wave or material correction found. Tolmin’s victim and police reporting still concerns the contained November 26 incident. CERT-FR’s December 1 closure warning, ENISA’s November 1–2 wave dates and Singapore’s December 2 retrospective guidance remain unchanged. Danfoss still lists 5.4.0 as current software and the 5.5.x security fix as planned; CISA’s advisory and December 4 KEV catalog retain the same findings and three older Danfoss entries. Incident dates, research notes, counter and editorial No were preserved.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://www.24ur.com/novice/slovenija/hekerski-napad-na-hladilnike.html",
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.enisa.europa.eu/news/joint-statement-on-cyber-incidents-in-refrigeration-systems-across-the-eu",
+      "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-019/",
+      "https://www.danfoss.com/en/service-and-support/downloads/dcs/adap-kool-software/ak-sm-800a/",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2026-12-01/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    ],
+    "sourceAccess": "Searched current English, French and Slovenian reporting, including date-bounded searches. Relevant victim/police reporting, agency statements and official CISA JSON were read directly. Danfoss’s complete indexed advisory text and indexed software-download listing were reviewed because direct website access was unavailable. Publication dates and continuing guidance were not treated as new incident dates or proof that a planned fix has shipped.",
+    "collectionHealth": "Scheduled run 47558380719 succeeded through collection, deployment and health checks. All three datasets last succeeded December 5 at 19:14:04 UTC, report status ok and retain the two-address exclusion policy. No December 6 scheduled run was visible yet; snapshots are less than one day old. No duplicate collection requests, credit-consuming audit or refrigeration-device access were performed."
   }
 ]
