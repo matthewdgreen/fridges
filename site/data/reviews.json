@@ -803,5 +803,23 @@
     ],
     "sourceAccess": "Searched current English, French and Slovenian reporting, including date-bounded searches. Parliamentary text, relevant victim reporting, agency statements and official CISA JSON were read directly. Complete indexed Danfoss advisory text and indexed current-software listings were reviewed. Publication dates, vulnerability disclosures and retrospective policy questions were distinguished from new incidents; a planned fix was not treated as a released update.",
     "collectionHealth": "Scheduled run 47690306209 succeeded through collection, deployment and health checks. All three datasets last succeeded December 6 at 19:15:33 UTC, report status ok and retain the two-address exclusion policy. No December 7 scheduled run was visible yet; snapshots are less than one day old. No duplicate collection requests, credit-consuming audit or refrigeration-device access were performed."
+  },
+  {
+    "date": "2026-12-08",
+    "checkedAt": "2026-12-08T13:34:24Z",
+    "outcome": "No verified new refrigeration incident or later major wave found. Radio Robin’s November 27 interview concerns the already-listed November 26 Tolmin incident; added the director’s statement that alarms had also been disabled, without changing the incident date, containment assessment or counter. Today’s indexed Hoffman commentary refers retrospectively to October’s French attacks. CERT-FR and Singapore guidance remain unchanged, Danfoss and CISA still describe the 5.5.x fix as planned, and CISA’s December 7 KEV catalog retains the same three older Danfoss entries. Editorial No and research notes were preserved.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://www.robin.si/kronika/kibernetski-napad-alpija-tolmin-kraja-trezorja-dobrovo/",
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-019/",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2026-12-01/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+      "https://tech.yahoo.com/cybersecurity/articles/reid-hoffman-says-cyber-hurricane-064402831.html"
+    ],
+    "sourceAccess": "Searched current English, French and Slovenian reporting, including date-bounded searches. Radio Robin’s full article was fetched directly after web-tool retrieval became unavailable; the relevant director interview and November 27 publication date were read. Agency guidance and official CISA JSON were read directly. Danfoss’s complete indexed advisory text was reviewed. The Yahoo-hosted December 8 commentary was available only in indexed text and was not used to establish an incident. Follow-up publication dates were not substituted for incident dates.",
+    "collectionHealth": "Scheduled run 47954245638 began December 8 at 00:29:56 UTC and succeeded through collection, deployment and health checks. All three datasets last succeeded at 00:30:04 UTC, report status ok and retain the two-address exclusion policy. The delayed run produced a December 8 observation; no December 7 observation was fabricated. Data is about 13 hours old. No duplicate collection requests, credit-consuming audit or refrigeration-device access were performed."
   }
 ]

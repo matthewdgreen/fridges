@@ -221,7 +221,7 @@
     "reportedAt": "2026-11-26",
     "location": "Slovenia · KZ Tolmin cooperative",
     "title": "Cooling settings altered at a Slovenian food cooperative",
-    "summary": "KZ Tolmin’s director told 24ur that staff found altered refrigeration settings at its Salamerija Alpija plant, slaughterhouse and one shop. One freezer setpoint was raised to 100°C and other settings to 20°C; these were target settings, not measured temperatures. Staff isolated the controls and used manual settings; no stock spoilage was reported. A 24ur follow-up quoted police investigating unauthorized access to remote refrigeration controls, while SI-CERT confirmed receipt of an incident report to Lider. The controller vendor, access method and any link to the earlier European attacks remain unconfirmed. This contained incident at one cooperative does not establish a substantial new wave.",
+    "summary": "KZ Tolmin’s director told 24ur that staff found altered refrigeration settings at its Salamerija Alpija plant, slaughterhouse and one shop. One freezer setpoint was raised to 100°C and other settings to 20°C; these were target settings, not measured temperatures. In a November 27 interview with Radio Robin, the director said alarm systems had also been disabled. Staff isolated the controls and used manual settings; no stock spoilage was reported. A 24ur follow-up quoted police investigating unauthorized access to remote refrigeration controls, while SI-CERT confirmed receipt of an incident report to Lider. The controller vendor, access method and any link to the earlier European attacks remain unconfirmed. This contained incident at one cooperative does not establish a substantial new wave.",
     "classification": "Reported attack · contained",
     "major": false,
     "sources": [
@@ -236,6 +236,10 @@
       {
         "name": "Lider · 27 Nov SI-CERT confirms incident report",
         "url": "https://lider.si/kz-tolmin-s-164-zaposlenimi-prijavila-kibernetski-incident-v-hladilnikih-si-cert-svetuje-15-ukrepov/"
+      },
+      {
+        "name": "Radio Robin · 27 Nov director interview and disabled alarms",
+        "url": "https://www.robin.si/kronika/kibernetski-napad-alpija-tolmin-kraja-trezorja-dobrovo/"
       }
     ]
   }
