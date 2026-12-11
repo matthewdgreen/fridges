@@ -857,5 +857,23 @@
     ],
     "sourceAccess": "Searched current English, French and Slovenian reporting, including date-bounded and December 10 searches. Relevant agency passages and official CISA JSON were read directly; complete indexed Danfoss advisory text was reviewed. The UK parliamentary industrial-device passage was available in indexed primary text, but direct PDF retrieval and the linked AP article failed; no refrigeration event was inferred from that limited material. Retrospective reports, generic industrial incidents and publication dates were distinguished from new refrigeration incidents.",
     "collectionHealth": "Scheduled run 48448728800 began December 10 at 01:28:54 UTC and succeeded through collection, deployment and health checks. All three datasets last succeeded at 01:29:12 UTC, report status ok and retain the two-address exclusion policy. The delayed run produced a December 10 observation; no December 9 observation was invented. Snapshots are about 12 hours old. No duplicate collection requests, credit-consuming audit or refrigeration-device access were performed."
+  },
+  {
+    "date": "2026-12-11",
+    "checkedAt": "2026-12-11T13:36:06Z",
+    "outcome": "No verified new refrigeration incident, later major wave or material correction found. CERT-FR’s December 1 closure warning, ENISA’s November 1–2 wave dates and Singapore’s retrospective guidance remain unchanged. Danfoss’s software listing still shows 5.4.0, while its advisory and CISA describe the 5.5.x fix as planned. CISA’s December 10 KEV catalog retains the same three older Danfoss entries added November 25. Searches returned follow-ups and guidance rather than a newly evidenced attack. Incident dates, research notes, counter and editorial No were preserved.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.enisa.europa.eu/news/joint-statement-on-cyber-incidents-in-refrigeration-systems-across-the-eu",
+      "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-019/",
+      "https://www.danfoss.com/en-gb/service-and-support/downloads/dcs/adap-kool-software/ak-sm-800a/",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2026-12-01/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    ],
+    "sourceAccess": "Searched current English, French and Slovenian reporting, including date-bounded and December 11 searches. Relevant agency passages and official CISA JSON were read directly. Complete indexed Danfoss advisory text and indexed current-software listings were reviewed. Retrospective reporting, security research, exposure counts and publication dates were distinguished from new incidents; a planned fix was not treated as a released update.",
+    "collectionHealth": "Scheduled run 48712767977 began December 11 at 04:22:42 UTC and succeeded through collection, deployment and health checks. All three datasets last succeeded at 04:22:50 UTC, report status ok and retain the two-address exclusion policy. Snapshots are about nine hours old. No duplicate collection requests, credit-consuming audit or refrigeration-device access were performed."
   }
 ]
