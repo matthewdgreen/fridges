@@ -1,5 +1,47 @@
 [
   {
+    "id": "israel-refrigeration-2026-03",
+    "date": "2026-03-01",
+    "dateLabel": "March–April 2026 · exact dates unknown",
+    "reportedAt": "2026-11-09",
+    "location": "Israel",
+    "title": "Earlier attacks on Israeli refrigeration controls",
+    "summary": "Swiss NCSC’s December 10 retrospective describes attacks on Israeli refrigeration controls in March and April 2026. France’s November 9 C4 report records Shahid Kaveh’s claim to a campaign including Israeli refrigeration equipment. Exact dates, victims, controller vendors and physical effects are not established by these reports.",
+    "classification": "Reported attacks · limited public detail",
+    "major": false,
+    "sources": [
+      {
+        "name": "C4 / CERT-FR · 9 Nov account of earlier claims",
+        "url": "https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-009.pdf"
+      },
+      {
+        "name": "Swiss NCSC · 10 Dec retrospective, pp. 4 and 9",
+        "url": "https://www.bacs.admin.ch/dam/en/sd-web/SrZt7FWjQoGM/20261210_Bericht_Cyberangriffe_Kuehlanlagen_EN.pdf"
+      }
+    ]
+  },
+  {
+    "id": "israel-food-plant-2026-05",
+    "date": "2026-05-01",
+    "dateLabel": "May 2026 · reported 24 May",
+    "reportedAt": "2026-05-24",
+    "location": "Israel · unnamed food-production plant",
+    "title": "Refrigeration sabotage destroys three compressors",
+    "summary": "Profero’s incident-response team says attackers reprogrammed two refrigeration systems at an unnamed Israeli food plant in May, locked out maintenance engineers and destroyed three compressors. Restoring the newer system took nearly a week. Profero attributes the attack to Cyber Isnaad Front, which it assesses is Iran-linked; this is the responder’s assessment. The public report does not identify the controller vendor or establish a link to the European attacks. This is a single-site historical incident, not a new major wave.",
+    "classification": "Incident-response report · physical damage",
+    "major": false,
+    "sources": [
+      {
+        "name": "Profero · 24 May incident-response report",
+        "url": "https://profero.io/blog/war-between-wars/"
+      },
+      {
+        "name": "Ynet · responder interview and follow-up",
+        "url": "https://www.ynetnews.com/tech-and-digital/article/hy0dwqnamg"
+      }
+    ]
+  },
+  {
     "id": "us-commissaries-2026-08",
     "date": "2026-08-26",
     "dateLabel": "Late August 2026",
@@ -81,7 +123,7 @@
     "reportedAt": "2026-11-02",
     "location": "Across Europe",
     "title": "Another wave. More spoiled food.",
-    "summary": "Refrigeration attacks were reported in Belgium, Estonia, Ireland, Luxembourg, the Netherlands and Sweden, with some settings raised to 50°C. Follow-ups described contemporaneous incidents in Germany, Portugal and Sicily; some affected systems used Danfoss controllers. Swiss reporting on November 5 described a refrigeration-control attack at Lüthi’s Fleischwaren in Köniz and altered cooling parameters at three Volg shops; exact incident dates, controller vendors and links to this wave were not established. Greece acknowledged domestic food-retail attacks on November 3 without incident dates or an established link to this wave. Finland reported suspected domestic incidents on November 3 and refrigeration-related damage on November 6, without incident dates or controller vendors. Separately, Ransom-ISAC’s November 6 analysis of an anonymized November 2 Copeland XWEB log describes configuration changes across 31 listed devices; actual temperatures, stock loss and a connection to other attacks remain unconfirmed. Claims of responsibility by NoName057(16) and Z-Pentest were reported on November 4 and remain independently unverified. On November 12, Belgium’s interior minister cited indications of possible Iranian involvement, while its foreign minister said official attribution was premature and the federal prosecutor kept the investigation open. A common perpetrator is unconfirmed, and these follow-ups do not establish a distinct new wave.",
+    "summary": "Refrigeration attacks were reported in Belgium, Estonia, Ireland, Luxembourg, the Netherlands and Sweden, with some settings raised to 50°C. Follow-ups described contemporaneous incidents in Germany, Portugal and Sicily; some affected systems used Danfoss controllers. Swiss reporting on November 5 described a refrigeration-control attack at Lüthi’s Fleischwaren in Köniz and altered cooling parameters at three Volg shops. Swiss NCSC’s December 10 retrospective places Swiss cases in the second wave and records two attack reports received in November, with further cases in the press. Exact individual incident dates and controller vendors remain unspecified. Greece acknowledged domestic food-retail attacks on November 3 without incident dates or an established link to this wave. Finland reported suspected domestic incidents on November 3 and refrigeration-related damage on November 6, without incident dates or controller vendors. Separately, Ransom-ISAC’s November 6 analysis of an anonymized November 2 Copeland XWEB log describes configuration changes across 31 listed devices; actual temperatures, stock loss and a connection to other attacks remain unconfirmed. Claims of responsibility by NoName057(16) and Z-Pentest were reported on November 4 and remain independently unverified. On November 12, Belgium’s interior minister cited indications of possible Iranian involvement, while its foreign minister said official attribution was premature and the federal prosecutor kept the investigation open. A common perpetrator is unconfirmed, and these follow-ups do not establish a distinct new wave.",
     "classification": "Reported attack wave",
     "major": true,
     "sources": [
@@ -140,6 +182,10 @@
       {
         "name": "Swiss NCSC · 10 Nov domestic incidents and guidance",
         "url": "https://www.bacs.admin.ch/en/warnung-kuehlanlagen-en"
+      },
+      {
+        "name": "Swiss NCSC · 10 Dec retrospective, pp. 3 and 9",
+        "url": "https://www.bacs.admin.ch/dam/en/sd-web/SrZt7FWjQoGM/20261210_Bericht_Cyberangriffe_Kuehlanlagen_EN.pdf"
       }
     ]
   },

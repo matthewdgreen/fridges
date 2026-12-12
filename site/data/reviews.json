@@ -875,5 +875,25 @@
     ],
     "sourceAccess": "Searched current English, French and Slovenian reporting, including date-bounded and December 11 searches. Relevant agency passages and official CISA JSON were read directly. Complete indexed Danfoss advisory text and indexed current-software listings were reviewed. Retrospective reporting, security research, exposure counts and publication dates were distinguished from new incidents; a planned fix was not treated as a released update.",
     "collectionHealth": "Scheduled run 48712767977 began December 11 at 04:22:42 UTC and succeeded through collection, deployment and health checks. All three datasets last succeeded at 04:22:50 UTC, report status ok and retain the two-address exclusion policy. Snapshots are about nine hours old. No duplicate collection requests, credit-consuming audit or refrigeration-device access were performed."
+  },
+  {
+    "date": "2026-12-12",
+    "checkedAt": "2026-12-12T13:36:21Z",
+    "outcome": "Reviewed the new December 10 Swiss NCSC retrospective. Updated Swiss cases’ connection to the November wave and distinguished two reports received by NCSC from a victim census. Added earlier Israeli refrigeration activity in March–April with the C4 claim caveat, plus Profero’s May single-plant incident-response account of three destroyed compressors. Dates are explicitly approximate; neither entry identifies a controller vendor or establishes a new European wave. Expanded the visible timeline range to March–November. Latest major date remains November 2, editorial No is unchanged, and no verified later major wave was found. Danfoss and CISA still describe the 5.5.x fix as planned; December 11 KEV retains the same three older Danfoss entries.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://www.bacs.admin.ch/dam/en/sd-web/SrZt7FWjQoGM/20261210_Bericht_Cyberangriffe_Kuehlanlagen_EN.pdf",
+      "https://www.bacs.admin.ch/en/26-kuehlsysteme-en",
+      "https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-009.pdf",
+      "https://profero.io/blog/war-between-wars/",
+      "https://www.ynetnews.com/tech-and-digital/article/hy0dwqnamg",
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2026-12-01/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    ],
+    "sourceAccess": "Searched current English, French and Slovenian reporting, then read the new Swiss report, its announcement, the original C4 report, Profero’s direct incident-response account and the responder’s Ynet interview. Official CISA JSON and CERT-FR guidance were read directly; complete indexed Danfoss advisory text was reviewed. Distinguished claims from verified physical effects, vendor-unknown incidents from confirmed Danfoss cases, historical event dates from publication dates, and reports received from numbers of affected systems. No technical attack procedures or indicators were republished.",
+    "collectionHealth": "Scheduled run 48929190197 succeeded through collection, deployment and health checks. All three datasets last succeeded December 12 at 04:10:15 UTC, report status ok and retain the two-address exclusion policy. Snapshots are about nine hours old. No duplicate collection requests, credit-consuming audit or refrigeration-device access were performed."
   }
 ]
