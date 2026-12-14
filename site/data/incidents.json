@@ -73,7 +73,7 @@
     "reportedAt": "2026-10-12",
     "location": "France",
     "title": "Supermarket fridges forced into defrost",
-    "summary": "An overnight wave disrupted supermarket refrigeration and spoiled stock. France's CERT confirmed numerous compromises of Danfoss AK-SM and AK-SC controllers. On November 9, France officially attributed the October 11–12 campaign to Iran’s Shahid Kaveh unit, affiliated with the Islamic Revolutionary Guard Corps. The accompanying C4 report describes about 700 affected retail sites and at least 15 fire outbreaks. This attribution concerns the October campaign; it does not establish responsibility for the November incidents.",
+    "summary": "An overnight wave disrupted supermarket refrigeration and spoiled stock. France's CERT confirmed numerous compromises of Danfoss AK-SM and AK-SC controllers. On November 9, France officially attributed the October 11–12 campaign to Iran’s Shahid Kaveh unit, affiliated with the Islamic Revolutionary Guard Corps. The accompanying C4 report describes about 700 affected retail sites and at least 15 fire outbreaks. On December 14, the EU imposed sanctions on Shahid Kaveh and three Iranian officials, citing the disruption of refrigeration at 700 French supermarkets. The sanctions concern the October campaign; they do not establish responsibility for the November incidents or a new attack wave.",
     "classification": "Confirmed compromises",
     "major": true,
     "sources": [
@@ -92,6 +92,10 @@
       {
         "name": "C4 / CERT-FR · 9 Nov attribution report",
         "url": "https://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-009/"
+      },
+      {
+        "name": "Council of the EU · 14 Dec sanctions",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/"
       }
     ]
   },

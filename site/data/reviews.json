@@ -913,5 +913,25 @@
     ],
     "sourceAccess": "Searched current English, French and Slovenian reporting, including date-bounded and December 13 searches. Relevant agency passages and official CISA JSON were read directly. Direct Danfoss retrieval failed; indexed advisory material was checked against CISA. News1’s page exposed metadata and its translation disclaimer but not article body; its indexed refrigeration excerpt was not used to establish an incident. Retrospective reporting and publication dates were distinguished from new events.",
     "collectionHealth": "Scheduled run 49058441969 succeeded through collection, deployment and health checks. All three datasets last succeeded December 13 at 02:50:50 UTC, report status ok and retain the two-address exclusion policy. Snapshots are about 11 hours old. No duplicate collection requests, credit-consuming audit or refrigeration-device access were performed."
+  },
+  {
+    "date": "2026-12-14",
+    "checkedAt": "2026-12-14T13:33:06Z",
+    "outcome": "Added the EU’s December 14 sanctions on Shahid Kaveh and three Iranian officials to the existing October France incident. The Council cites refrigeration disruption at 700 French supermarkets; this is a significant attribution and sanctions follow-up, not a new attack. No verified later refrigeration incident or major wave found. Swiss retrospective, CERT-FR and Singapore guidance remain consistent with the timeline. Danfoss and CISA still describe 5.5.x as planned; the December 11 KEV catalog retains the same three older Danfoss entries. Incident dates, major flags, counter and editorial No were preserved.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/",
+      "https://apnews.com/article/4e74c668627d8426e7344949f1326181",
+      "https://malaysia.news.yahoo.com/eu-adopts-sanctions-against-iran-113100268.html",
+      "https://www.bacs.admin.ch/en/26-kuehlsysteme-en",
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-019/",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2026-12-01/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    ],
+    "sourceAccess": "Searched English, French and Slovenian reporting, with date-bounded and December 14 queries. Read agency pages and official CISA JSON directly. Direct Council, EUR-Lex and Danfoss retrieval failed; the Council’s full indexed statement and indexed Danfoss advisory were reviewed. Indexed AP and Reuters reporting corroborate that today’s sanctions concern the October attacks. The Council headline says four individuals, but its body names three; the entry follows the body and corroborating reports. No new November attribution was inferred.",
+    "collectionHealth": "Scheduled run 49198511318 succeeded through build, deployment and health checks. All three datasets last succeeded December 14 at 02:27:16 UTC, report status ok and retain the two-address exclusion policy. Snapshots are about 11 hours old. No duplicate collection requests, credit-consuming audit or refrigeration-device access were performed."
   }
 ]
