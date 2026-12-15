@@ -5,8 +5,8 @@
   "metric": "services",
   "scope": "worldwide",
   "fingerprintSource": "https://censys.com/blog/frostbitten-in-france-a-danfoss-storeview-internet-exposure-report",
-  "status": "ok",
-  "lastAttemptAt": "2026-12-14T02:27:16Z",
+  "status": "error",
+  "lastAttemptAt": "2026-12-15T08:37:54Z",
   "lastSuccessAt": "2026-12-14T02:27:16Z",
   "history": [
     {
@@ -2041,5 +2041,6 @@
     "excludedIPs": 2,
     "reason": "Two manually identified high-multiplicity addresses; suspected emulation.",
     "historicalCorrection": "Earlier observations are preserved. Exact per-IP contributions were not retained."
-  }
+  },
+  "lastError": "Inconsistent version populations"
 }
