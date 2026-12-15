@@ -933,5 +933,24 @@
     ],
     "sourceAccess": "Searched English, French and Slovenian reporting, with date-bounded and December 14 queries. Read agency pages and official CISA JSON directly. Direct Council, EUR-Lex and Danfoss retrieval failed; the Council’s full indexed statement and indexed Danfoss advisory were reviewed. Indexed AP and Reuters reporting corroborate that today’s sanctions concern the October attacks. The Council headline says four individuals, but its body names three; the entry follows the body and corroborating reports. No new November attribution was inferred.",
     "collectionHealth": "Scheduled run 49198511318 succeeded through build, deployment and health checks. All three datasets last succeeded December 14 at 02:27:16 UTC, report status ok and retain the two-address exclusion policy. Snapshots are about 11 hours old. No duplicate collection requests, credit-consuming audit or refrigeration-device access were performed."
+  },
+  {
+    "date": "2026-12-15",
+    "checkedAt": "2026-12-15T13:27:40Z",
+    "outcome": "No verified new refrigeration incident, later major wave or material editorial correction found. December 14–15 sanctions reporting concerns the October French attacks already updated yesterday. Le Monde’s December 14 opinion article discusses October and device security rather than a new incident. CERT-FR, the Swiss retrospective and Danfoss/CISA guidance remain consistent with the site; 5.5.x is still described as planned and the December 11 KEV catalog has the same three older Danfoss entries. Incident dates, counter and editorial No were preserved.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.bacs.admin.ch/en/26-kuehlsysteme-en",
+      "https://www.lemonde.fr/idees/article/2026/12/14/cyberattaque-des-refrigerateurs-de-supermarches-une-fois-detournes-ces-equipements-peuvent-devenir-des-armes-numeriques_6821532_3232.html",
+      "https://apnews.com/article/4e74c668627d8426e7344949f1326181",
+      "https://iranwire.com/en/features/161600-how-did-french-refrigerators-attacks-lead-to-europe-acting-against-irgc/",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2026-12-01/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    ],
+    "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 15 queries. Read CERT-FR, Swiss NCSC, Le Monde and official CISA JSON directly. Direct Danfoss and IranWire retrieval failed; indexed Danfoss advisory and sanctions coverage were reviewed. Inaccessible material was not used to establish a new incident.",
+    "collectionHealth": "Scheduled run 49499223973 published successfully but failed its final health check. IP and service snapshots succeeded December 15 at 08:37:54 UTC. Firmware collection recorded Inconsistent version populations: a honeypot-filtered version bucket exceeded its inclusive counterpart. The bucket and underlying counts were not retained, so the precise cause is unconfirmed; changing index results are a possible explanation. Firmware history and last success remain December 14 at 02:27:16 UTC, and status error is preserved. All datasets retain the two-address exclusion policy. No retry, duplicate collection, full-result audit or refrigeration-device access was performed; the next scheduled run can attempt a fresh snapshot."
   }
 ]
