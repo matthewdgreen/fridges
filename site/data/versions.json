@@ -6,8 +6,8 @@
   "scope": "worldwide",
   "fingerprintSource": "https://censys.com/blog/frostbitten-in-france-a-danfoss-storeview-internet-exposure-report",
   "status": "ok",
-  "lastAttemptAt": "2026-12-16T05:01:16Z",
-  "lastSuccessAt": "2026-12-16T05:01:16Z",
+  "lastAttemptAt": "2026-12-16T20:16:06Z",
+  "lastSuccessAt": "2026-12-16T20:16:06Z",
   "history": [
     {
       "date": "2026-11-03",
@@ -2036,9 +2036,9 @@
     },
     {
       "date": "2026-12-16",
-      "collectedAt": "2026-12-16T05:01:16Z",
+      "collectedAt": "2026-12-16T20:16:06Z",
       "all": {
-        "total": 7077,
+        "total": 7093,
         "versions": {
           "SMG09.000.116 (0135)": 0,
           "SMG09.000.116/118/129 (ambiguous)": 4,
@@ -2048,19 +2048,19 @@
           "3.0.12": 11,
           "3.1.11": 11,
           "3.2.6": 100,
-          "3.3.0": 81,
+          "3.3.0": 83,
           "4.0.14": 27,
-          "4.1.4": 39,
-          "4.2.4": 53,
-          "4.3.1": 5740,
+          "4.1.4": 38,
+          "4.2.4": 52,
+          "4.3.1": 5750,
           "5.0.19": 33,
-          "5.1.1": 70,
-          "5.3.2": 216,
-          "Unknown/unmapped": 657
+          "5.1.1": 71,
+          "5.3.2": 217,
+          "Unknown/unmapped": 661
         }
       },
       "excludingHoneypots": {
-        "total": 6427,
+        "total": 6447,
         "versions": {
           "SMG09.000.116 (0135)": 0,
           "SMG09.000.116/118/129 (ambiguous)": 4,
@@ -2070,19 +2070,19 @@
           "3.0.12": 11,
           "3.1.11": 11,
           "3.2.6": 100,
-          "3.3.0": 81,
+          "3.3.0": 83,
           "4.0.14": 27,
-          "4.1.4": 39,
-          "4.2.4": 53,
-          "4.3.1": 5451,
+          "4.1.4": 38,
+          "4.2.4": 52,
+          "4.3.1": 5471,
           "5.0.19": 33,
-          "5.1.1": 70,
-          "5.3.2": 216,
-          "Unknown/unmapped": 296
+          "5.1.1": 71,
+          "5.3.2": 217,
+          "Unknown/unmapped": 294
         }
       },
-      "honeypotServicesExcluded": 650,
-      "finishedAt": "2026-12-16T05:01:35Z",
+      "honeypotServicesExcluded": 646,
+      "finishedAt": "2026-12-16T20:16:26Z",
       "populationPolicy": "exclude-two-high-multiplicity-ips-2026-11-06",
       "manuallyExcludedIPs": 2
     }
