@@ -987,5 +987,23 @@
     ],
     "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 17 queries. Read CERT-FR, Swiss NCSC, Belgian parliamentary pages 6–8 (PDF pages 16–18) and official CISA JSON directly. SECITHUB could not be opened; its indexed chronology was reviewed and establishes no new incident. Indexed Danfoss advisory was checked against CISA. Search publication and crawl dates were distinguished from event and hearing dates.",
     "collectionHealth": "Latest scheduled run 49894695371 succeeded through build, deployment and health checks. All three datasets report ok and last succeeded December 16 at 20:16:06 UTC, about 17 hours before review. This replaced the earlier December 16 observations under the one-row-per-UTC-day policy; no December 17 observation is yet published. Firmware’s December 15 gap remains. The two-address exclusion policy is retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
+  },
+  {
+    "date": "2026-12-18",
+    "checkedAt": "2026-12-18T13:28:36Z",
+    "outcome": "No verified new refrigeration incident, later major wave or material correction found. Radio-Canada’s December 17 reporting describes precautionary restrictions on remote access at Quebec grocers after Europe’s autumn attacks; it does not establish a Canadian attack. Its broader exposure estimates are not comparable to our StoreView census. CERT-FR and the Swiss retrospective are unchanged. Danfoss/CISA still describe 5.5.x as planned; the December 17 KEV catalog retains the same three older Danfoss entries. Incident dates, counter and editorial No were preserved.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.bacs.admin.ch/en/26-kuehlsysteme-en",
+      "https://ici.radio-canada.ca/article/info/2307570/supermarches-alerte-cyberattaques-refrigerateurs",
+      "https://kiosknews.app/article/d522ab86108d84aa",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2026-12-01/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    ],
+    "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 18 queries. Read CERT-FR, Swiss NCSC and official CISA JSON directly. Radio-Canada’s original page could not be opened; its full attributed text on KioskNews was reviewed. Direct Danfoss retrieval failed; indexed vendor advisory and advisory index were checked against CISA. Preventive measures and exposed services were distinguished from compromises and physical fridges.",
+    "collectionHealth": "Latest scheduled run 50110770503 succeeded through build, deployment and health checks. All datasets report ok and last succeeded December 17 at 17:12:47 UTC, about 20 hours before review; no December 18 observation is yet published. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection, full-result audit or refrigeration-device access was performed."
   }
 ]
