@@ -6,8 +6,8 @@
   "scope": "worldwide",
   "fingerprintSource": "https://censys.com/blog/frostbitten-in-france-a-danfoss-storeview-internet-exposure-report",
   "status": "ok",
-  "lastAttemptAt": "2026-12-19T15:53:09Z",
-  "lastSuccessAt": "2026-12-19T15:53:09Z",
+  "lastAttemptAt": "2026-12-20T16:06:49Z",
+  "lastSuccessAt": "2026-12-20T16:06:49Z",
   "history": [
     {
       "date": "2026-11-03",
@@ -2239,6 +2239,58 @@
       },
       "honeypotServicesExcluded": 521,
       "finishedAt": "2026-12-19T15:53:28Z",
+      "populationPolicy": "exclude-two-high-multiplicity-ips-2026-11-06",
+      "manuallyExcludedIPs": 2
+    },
+    {
+      "date": "2026-12-20",
+      "collectedAt": "2026-12-20T16:06:49Z",
+      "all": {
+        "total": 6038,
+        "versions": {
+          "SMG09.000.116 (0135)": 0,
+          "SMG09.000.116/118/129 (ambiguous)": 4,
+          "SMG09.000.135 (0176)": 1,
+          "SMG09.000.135 (0179)": 6,
+          "SMG09.000.141": 27,
+          "3.0.12": 11,
+          "3.1.11": 11,
+          "3.2.6": 101,
+          "3.3.0": 77,
+          "4.0.14": 25,
+          "4.1.4": 40,
+          "4.2.4": 51,
+          "4.3.1": 4738,
+          "5.0.19": 34,
+          "5.1.1": 82,
+          "5.3.2": 212,
+          "Unknown/unmapped": 618
+        }
+      },
+      "excludingHoneypots": {
+        "total": 5530,
+        "versions": {
+          "SMG09.000.116 (0135)": 0,
+          "SMG09.000.116/118/129 (ambiguous)": 4,
+          "SMG09.000.135 (0176)": 1,
+          "SMG09.000.135 (0179)": 6,
+          "SMG09.000.141": 27,
+          "3.0.12": 11,
+          "3.1.11": 11,
+          "3.2.6": 101,
+          "3.3.0": 77,
+          "4.0.14": 25,
+          "4.1.4": 40,
+          "4.2.4": 51,
+          "4.3.1": 4526,
+          "5.0.19": 34,
+          "5.1.1": 82,
+          "5.3.2": 212,
+          "Unknown/unmapped": 322
+        }
+      },
+      "honeypotServicesExcluded": 508,
+      "finishedAt": "2026-12-20T16:07:07Z",
       "populationPolicy": "exclude-two-high-multiplicity-ips-2026-11-06",
       "manuallyExcludedIPs": 2
     }
