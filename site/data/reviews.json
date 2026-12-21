@@ -1005,5 +1005,25 @@
     ],
     "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 18 queries. Read CERT-FR, Swiss NCSC and official CISA JSON directly. Radio-Canada’s original page could not be opened; its full attributed text on KioskNews was reviewed. Direct Danfoss retrieval failed; indexed vendor advisory and advisory index were checked against CISA. Preventive measures and exposed services were distinguished from compromises and physical fridges.",
     "collectionHealth": "Latest scheduled run 50110770503 succeeded through build, deployment and health checks. All datasets report ok and last succeeded December 17 at 17:12:47 UTC, about 20 hours before review; no December 18 observation is yet published. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection, full-result audit or refrigeration-device access was performed."
+  },
+  {
+    "date": "2026-12-21",
+    "checkedAt": "2026-12-21T22:28:47Z",
+    "outcome": "Corrected the existing November wave: Yle’s November 4 interview with Finnish NCSC confirms the November 2 disruptions at a few smaller K-Group stores were cyberattacks, superseding our suspected label. No vendor, precise victim count or perpetrator was established. Added France’s December 16 owner-notification notice to the research note: ANSSI found potentially vulnerable refrigeration systems and worked with internet providers to notify owners. This concerns exposure, not a new wave. No verified later major attack found. Danfoss/CISA still describe 5.5.x as planned, and the December 18 KEV catalog retains the same three older Danfoss entries. Incident dates, major flags, counter and editorial No were preserved.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/alerte-vulnerabilite-informatique-installations-refrigeration-202612",
+      "https://www.01net.com/actualites/piratage-des-frigos-lanssi-alerte-sur-des-installations-encore-vulnerables-en-france.html",
+      "https://yle.fi/a/74-20255142",
+      "https://yle.fi/a/7-10108167",
+      "https://csis-website-prod.s3.amazonaws.com/s3fs-public/2026-12/261217_Jones_Russia_Sabotage.pdf",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2026-12-01/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    ],
+    "sourceAccess": "Searched English, French, Slovenian and Finnish/Swedish reporting, covering December 18–21 and tracing historical Finland claims. Read CERT-FR, Cybermalveillance.gouv.fr, 01net, Yle’s Finnish original and Swedish follow-up, and official CISA JSON directly. Danfoss’s indexed advisory was checked against CISA. CSIS’s indexed retrospective prompted the Finland check, but its PDF text could not be reviewed; its more specific victim-count and vendor claims were not adopted. Exposed-device totals were not treated as victim counts. This review covers the interval since December 18.",
+    "collectionHealth": "Scheduled runs on December 18–21 all report success. Latest run 50889058798 passed build, deployment and health checks; all datasets report ok and last succeeded December 21 at 20:13:53 UTC. Daily observations for December 18–21 are present, with the two-address exclusion policy retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
   }
 ]
