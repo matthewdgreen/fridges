@@ -1025,5 +1025,23 @@
     ],
     "sourceAccess": "Searched English, French, Slovenian and Finnish/Swedish reporting, covering December 18–21 and tracing historical Finland claims. Read CERT-FR, Cybermalveillance.gouv.fr, 01net, Yle’s Finnish original and Swedish follow-up, and official CISA JSON directly. Danfoss’s indexed advisory was checked against CISA. CSIS’s indexed retrospective prompted the Finland check, but its PDF text could not be reviewed; its more specific victim-count and vendor claims were not adopted. Exposed-device totals were not treated as victim counts. This review covers the interval since December 18.",
     "collectionHealth": "Scheduled runs on December 18–21 all report success. Latest run 50889058798 passed build, deployment and health checks; all datasets report ok and last succeeded December 21 at 20:13:53 UTC. Daily observations for December 18–21 are present, with the two-address exclusion policy retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
+  },
+  {
+    "date": "2026-12-22",
+    "checkedAt": "2026-12-22T13:33:17Z",
+    "outcome": "No verified new refrigeration incident, later major wave or material correction found. CERT-FR and the December 16 French owner-notification notice are unchanged. Bitsight’s exposure analysis is dated November 4 and concerns the October/November waves; its counts use a different dataset and filtering method. Today’s indexed ACR Journal engineering guidance also refers to those earlier incidents. Danfoss’s indexed advisory still describes 5.5.x as planned; CISA’s advisory and December 18 KEV catalog retain the existing position and three older Danfoss entries. Yesterday’s Finland correction, incident dates, counter and editorial No were preserved.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/alerte-vulnerabilite-informatique-installations-refrigeration-202612",
+      "https://www.bitsight.com/blog/supermarket-refrigeration-cyberattacks-data",
+      "https://www.acrjournal.uk/industry-news/when-the-controller-says-all-is-well-how-refrigeration-engineers-can-tell-a-cyber-attack-from-a-fault/",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    ],
+    "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 22 queries. Read CERT-FR, Cybermalveillance.gouv.fr, Bitsight and official CISA JSON directly. ACR Journal could not be opened; its indexed date and retrospective introduction were checked without using it to establish an incident. Danfoss’s indexed advisory table was checked against CISA. New publication/crawl dates and exposure estimates were distinguished from attack dates and victims.",
+    "collectionHealth": "Latest scheduled run 50889058798 remains successful through build, deployment and health checks. All datasets report ok and last succeeded December 21 at 20:13:53 UTC, about 17 hours before review; no December 22 observation is yet published. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
   }
 ]
