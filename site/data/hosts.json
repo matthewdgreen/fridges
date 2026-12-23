@@ -5,8 +5,8 @@
   "metric": "unique_ip_addresses",
   "scope": "worldwide",
   "status": "ok",
-  "lastAttemptAt": "2026-12-22T17:57:31Z",
-  "lastSuccessAt": "2026-12-22T17:57:31Z",
+  "lastAttemptAt": "2026-12-23T17:53:19Z",
+  "lastSuccessAt": "2026-12-23T17:53:19Z",
   "history": [
     {
       "date": "2026-11-03",
@@ -989,6 +989,27 @@
         "facetServices": 5468
       },
       "taggedServicesExcluded": 445,
+      "populationPolicy": "exclude-two-high-multiplicity-ips-2026-11-06",
+      "manuallyExcludedIPs": 2
+    },
+    {
+      "date": "2026-12-23",
+      "collectedAt": "2026-12-23T17:53:19Z",
+      "all": {
+        "services": 5890,
+        "uniqueIPs": 1152,
+        "cardinalityMethod": "singleton-tail",
+        "facetRows": 1000,
+        "facetServices": 5738
+      },
+      "excludingTaggedServices": {
+        "services": 5467,
+        "uniqueIPs": 983,
+        "cardinalityMethod": "complete-facet",
+        "facetRows": 983,
+        "facetServices": 5467
+      },
+      "taggedServicesExcluded": 423,
       "populationPolicy": "exclude-two-high-multiplicity-ips-2026-11-06",
       "manuallyExcludedIPs": 2
     }
