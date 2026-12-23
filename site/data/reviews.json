@@ -1043,5 +1043,25 @@
     ],
     "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 22 queries. Read CERT-FR, Cybermalveillance.gouv.fr, Bitsight and official CISA JSON directly. ACR Journal could not be opened; its indexed date and retrospective introduction were checked without using it to establish an incident. Danfoss’s indexed advisory table was checked against CISA. New publication/crawl dates and exposure estimates were distinguished from attack dates and victims.",
     "collectionHealth": "Latest scheduled run 50889058798 remains successful through build, deployment and health checks. All datasets report ok and last succeeded December 21 at 20:13:53 UTC, about 17 hours before review; no December 22 observation is yet published. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
+  },
+  {
+    "date": "2026-12-23",
+    "checkedAt": "2026-12-23T13:34:17Z",
+    "outcome": "No verified new refrigeration incident, later major wave or material correction found. Singapore’s December 23 letter and today’s Straits Times preparedness report refer to overseas autumn incidents without establishing a new refrigeration attack. Indexed December 22 US television reporting mentions Australia and New Zealand but supplies no identifiable victims or incident dates in the accessible material; those claims were not adopted. CERT-FR and France’s December 16 exposure notice are unchanged. Danfoss/CISA still describe 5.5.x as planned; the December 22 KEV catalog retains the same three older Danfoss entries. Incident dates, counter and editorial No were preserved.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/alerte-vulnerabilite-informatique-installations-refrigeration-202612",
+      "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-019/",
+      "https://www.csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat/",
+      "https://www.straitstimes.com/singapore/stockpile-food-keep-cash-authorities-abroad-urge-public-to-brace-for-ai-cyberattacks",
+      "https://www.youtube.com/watch?v=EwSAOhBJnzk",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    ],
+    "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 23 queries. Read CERT-FR, Cybermalveillance.gouv.fr, Singapore’s December 2 advisory and official CISA JSON directly. Reviewed indexed text of Singapore’s December 23 letter, Straits Times reporting, the US television description and Danfoss’s advisory table; direct access to the letter and television page failed. Indexed warnings, unsupported geography and new publication/crawl dates were not treated as evidence of a new incident.",
+    "collectionHealth": "Latest scheduled run 51129517154 succeeded through build, deployment and health checks. All three datasets report ok and last succeeded December 22 at 17:57:31 UTC, about 20 hours before review; no December 23 observation is yet published. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
   }
 ]
