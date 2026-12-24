@@ -1063,5 +1063,23 @@
     ],
     "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 23 queries. Read CERT-FR, Cybermalveillance.gouv.fr, Singapore’s December 2 advisory and official CISA JSON directly. Reviewed indexed text of Singapore’s December 23 letter, Straits Times reporting, the US television description and Danfoss’s advisory table; direct access to the letter and television page failed. Indexed warnings, unsupported geography and new publication/crawl dates were not treated as evidence of a new incident.",
     "collectionHealth": "Latest scheduled run 51129517154 succeeded through build, deployment and health checks. All three datasets report ok and last succeeded December 22 at 17:57:31 UTC, about 20 hours before review; no December 23 observation is yet published. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
+  },
+  {
+    "date": "2026-12-24",
+    "checkedAt": "2026-12-24T13:32:40Z",
+    "outcome": "No verified new refrigeration incident, later major wave or material correction found. MITRE’s campaign entry, modified December 22, describes the existing October/November incidents and limits France’s attribution to October. Jamaica CIRT’s December 16 warning is also retrospective and establishes no domestic refrigeration attack. CERT-FR and France’s exposure-notification notice are unchanged. Danfoss/CISA still describe 5.5.x as planned; the December 23 KEV catalog retains the same three older Danfoss entries. Incident dates, counter and editorial No were preserved.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/alerte-vulnerabilite-informatique-installations-refrigeration-202612",
+      "https://attack.mitre.org/campaigns/C0067/",
+      "https://cirt.gov.jm/alert/cyberattacks-danfoss-and-other-refrigeration-controllers-spoil-food-europe-critical-flaws",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    ],
+    "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 24 queries. Read CERT-FR, Cybermalveillance.gouv.fr, MITRE, Jamaica CIRT and official CISA JSON directly. Direct Danfoss access failed; its indexed advisory and advisory table were checked against CISA. New crawl dates, retrospective accounts and exposure notices were distinguished from new compromises.",
+    "collectionHealth": "Scheduled run 51399667970 passed build, deployment and health checks. All three datasets report ok and last succeeded December 23 at 17:53:19 UTC, about 20 hours before review; no December 24 observation is yet published. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
   }
 ]
