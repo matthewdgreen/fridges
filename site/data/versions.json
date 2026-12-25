@@ -6,8 +6,8 @@
   "scope": "worldwide",
   "fingerprintSource": "https://censys.com/blog/frostbitten-in-france-a-danfoss-storeview-internet-exposure-report",
   "status": "ok",
-  "lastAttemptAt": "2026-12-24T17:42:02Z",
-  "lastSuccessAt": "2026-12-24T17:42:02Z",
+  "lastAttemptAt": "2026-12-25T17:42:01Z",
+  "lastSuccessAt": "2026-12-25T17:42:01Z",
   "history": [
     {
       "date": "2026-11-03",
@@ -2499,6 +2499,58 @@
       },
       "honeypotServicesExcluded": 416,
       "finishedAt": "2026-12-24T17:42:19Z",
+      "populationPolicy": "exclude-two-high-multiplicity-ips-2026-11-06",
+      "manuallyExcludedIPs": 2
+    },
+    {
+      "date": "2026-12-25",
+      "collectedAt": "2026-12-25T17:42:01Z",
+      "all": {
+        "total": 5615,
+        "versions": {
+          "SMG09.000.116 (0135)": 0,
+          "SMG09.000.116/118/129 (ambiguous)": 4,
+          "SMG09.000.135 (0176)": 2,
+          "SMG09.000.135 (0179)": 6,
+          "SMG09.000.141": 26,
+          "3.0.12": 8,
+          "3.1.11": 10,
+          "3.2.6": 97,
+          "3.3.0": 73,
+          "4.0.14": 24,
+          "4.1.4": 43,
+          "4.2.4": 49,
+          "4.3.1": 4434,
+          "5.0.19": 29,
+          "5.1.1": 92,
+          "5.3.2": 219,
+          "Unknown/unmapped": 499
+        }
+      },
+      "excludingHoneypots": {
+        "total": 5232,
+        "versions": {
+          "SMG09.000.116 (0135)": 0,
+          "SMG09.000.116/118/129 (ambiguous)": 4,
+          "SMG09.000.135 (0176)": 2,
+          "SMG09.000.135 (0179)": 6,
+          "SMG09.000.141": 26,
+          "3.0.12": 8,
+          "3.1.11": 10,
+          "3.2.6": 97,
+          "3.3.0": 73,
+          "4.0.14": 24,
+          "4.1.4": 43,
+          "4.2.4": 49,
+          "4.3.1": 4261,
+          "5.0.19": 29,
+          "5.1.1": 92,
+          "5.3.2": 219,
+          "Unknown/unmapped": 289
+        }
+      },
+      "honeypotServicesExcluded": 383,
+      "finishedAt": "2026-12-25T17:42:20Z",
       "populationPolicy": "exclude-two-high-multiplicity-ips-2026-11-06",
       "manuallyExcludedIPs": 2
     }
