@@ -1099,5 +1099,24 @@
     ],
     "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 25 queries. Read CERT-FR, Cybermalveillance.gouv.fr, FDA, NÚKIB and official CISA JSON directly. Direct Danfoss access failed; its indexed advisory and advisory table were checked against CISA. Retrospective reporting, exposure notices and fresh crawl dates were distinguished from new incidents.",
     "collectionHealth": "Scheduled runs on December 24 and 25 succeeded. Latest run 51823589969 passed build, deployment and health checks; all three datasets report ok and last succeeded December 25 at 17:42:01 UTC, about three hours before review. Both daily observations are present. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
+  },
+  {
+    "date": "2026-12-26",
+    "checkedAt": "2026-12-26T13:34:20Z",
+    "outcome": "No verified new refrigeration incident, later major wave or material correction found. December 24–25 reporting on the Macron–Pezeshkian call and Iran’s renewed denial concerns the existing attribution dispute, not a new attack or a revision of France’s October attribution. CERT-FR, France’s December 16 exposure notice and the Swiss December 10 retrospective remain unchanged. Danfoss/CISA still describe 5.5.x as planned; the December 23 KEV catalog retains the same three older Danfoss entries. Incident dates, counter and editorial No were preserved.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/alerte-vulnerabilite-informatique-installations-refrigeration-202612",
+      "https://www.bacs.admin.ch/en/26-kuehlsysteme-en",
+      "https://www.channelnewsasia.com/world/macron-says-he-asked-iranian-president-stop-hostile-actions-against-france-6736476",
+      "https://www.aa.com.tr/en/europe/iran-disputes-french-account-of-macron-pezeshkian-call-rejects-cyberattack-allegations/4171192",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    ],
+    "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 26 queries. Read CERT-FR, Cybermalveillance.gouv.fr, Swiss NCSC, AFP via CNA, Anadolu and official CISA JSON directly. Direct Danfoss access failed; its indexed advisory and advisory table were checked against CISA. Diplomatic follow-ups, retrospective reporting and fresh crawl dates were distinguished from incident dates.",
+    "collectionHealth": "Latest scheduled run 51823589969 passed build, deployment and health checks. All three datasets report ok and last succeeded December 25 at 17:42:01 UTC, about 20 hours before review; no December 26 observation is yet published. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
   }
 ]
