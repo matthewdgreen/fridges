@@ -1118,5 +1118,23 @@
     ],
     "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 26 queries. Read CERT-FR, Cybermalveillance.gouv.fr, Swiss NCSC, AFP via CNA, Anadolu and official CISA JSON directly. Direct Danfoss access failed; its indexed advisory and advisory table were checked against CISA. Diplomatic follow-ups, retrospective reporting and fresh crawl dates were distinguished from incident dates.",
     "collectionHealth": "Latest scheduled run 51823589969 passed build, deployment and health checks. All three datasets report ok and last succeeded December 25 at 17:42:01 UTC, about 20 hours before review; no December 26 observation is yet published. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
+  },
+  {
+    "date": "2026-12-27",
+    "checkedAt": "2026-12-27T13:26:39Z",
+    "outcome": "No verified new refrigeration incident, later major wave or material correction found. Citizen Digital’s AFP story surfaced with a December 27 indexed update, but its original November 2 date and Belgian/Swedish incident descriptions establish that it covers the existing wave. CERT-FR, France’s December 16 exposure notice and Singapore’s December 2 advisory are unchanged. Danfoss/CISA still describe 5.5.x as planned; the December 23 KEV catalog retains the same three older Danfoss entries. Incident dates, counter and editorial No were preserved.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/alerte-vulnerabilite-informatique-installations-refrigeration-202612",
+      "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-019/",
+      "https://citizen.digital/article/new-fridge-cyberattack-hits-belgium-stores-n393190",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    ],
+    "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 27 queries. Read CERT-FR, Cybermalveillance.gouv.fr, Singapore CSA, AFP via Citizen Digital and official CISA JSON directly. Citizen’s indexed update date differs from its directly retrieved page; both retain the November 2 original date. Direct Danfoss access failed; its indexed advisory table was checked against CISA. Updated-page dates and exposure reports were not treated as new attacks.",
+    "collectionHealth": "Scheduled run 51978057516 passed build, deployment and health checks. All three datasets report ok and last succeeded December 26 at 16:50:40 UTC, about 21 hours before review; no December 27 observation is yet published. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
   }
 ]
