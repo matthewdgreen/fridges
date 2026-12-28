@@ -1136,5 +1136,24 @@
     ],
     "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 27 queries. Read CERT-FR, Cybermalveillance.gouv.fr, Singapore CSA, AFP via Citizen Digital and official CISA JSON directly. Citizen’s indexed update date differs from its directly retrieved page; both retain the November 2 original date. Direct Danfoss access failed; its indexed advisory table was checked against CISA. Updated-page dates and exposure reports were not treated as new attacks.",
     "collectionHealth": "Scheduled run 51978057516 passed build, deployment and health checks. All three datasets report ok and last succeeded December 26 at 16:50:40 UTC, about 21 hours before review; no December 27 observation is yet published. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
+  },
+  {
+    "date": "2026-12-28",
+    "checkedAt": "2026-12-28T13:30:34Z",
+    "outcome": "No verified new refrigeration incident, later major wave or material correction found. Dawn’s December 28 preparedness reprint and Fortinet’s December 14 alert describe earlier waves. CERT-FR, France’s December 16 exposure notice and the Swiss December 10 retrospective are unchanged. Danfoss/CISA still describe 5.5.x as planned; the December 23 KEV catalog retains the same three older Danfoss entries. Incident dates, counter and editorial No were preserved.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/alerte-vulnerabilite-informatique-installations-refrigeration-202612",
+      "https://www.bacs.admin.ch/en/26-kuehlsysteme-en",
+      "https://community.fortinet.com/fortindrcloud-59/fortiguard-outbreak-alert-refrigeration-control-systems-attack-231876",
+      "https://www.dawn.com/news/2054265/cash-is-king-again-as-ai-cyberattacks-grow-worldwide",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    ],
+    "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 28 queries. Read CERT-FR, Cybermalveillance.gouv.fr, Swiss NCSC, Fortinet and official CISA JSON directly. Dawn and Danfoss direct access failed; indexed Dawn dates/incident references and Danfoss advisory table were reviewed. Reprints, exposure reports and fresh crawl dates were distinguished from new attacks.",
+    "collectionHealth": "Scheduled run 52144327607 passed build, deployment and health checks. All three datasets report ok and last succeeded December 27 at 17:21:58 UTC, about 20 hours before review; no December 28 observation is yet published. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
   }
 ]
