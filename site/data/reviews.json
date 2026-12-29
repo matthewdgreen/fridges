@@ -1155,5 +1155,23 @@
     ],
     "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 28 queries. Read CERT-FR, Cybermalveillance.gouv.fr, Swiss NCSC, Fortinet and official CISA JSON directly. Dawn and Danfoss direct access failed; indexed Dawn dates/incident references and Danfoss advisory table were reviewed. Reprints, exposure reports and fresh crawl dates were distinguished from new attacks.",
     "collectionHealth": "Scheduled run 52144327607 passed build, deployment and health checks. All three datasets report ok and last succeeded December 27 at 17:21:58 UTC, about 20 hours before review; no December 28 observation is yet published. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
+  },
+  {
+    "date": "2026-12-29",
+    "checkedAt": "2026-12-29T13:52:05Z",
+    "outcome": "No verified new refrigeration incident, later major wave or material correction found. Today’s indexed Electrolux report concerns Australian online-store customer data, without establishing refrigeration-control sabotage. Unit 42’s analysis covers the October/November waves and November 5–6 exposure observations, not a new wave. CERT-FR and France’s exposure notice are unchanged. Danfoss/CISA still describe 5.5.x as planned; the December 28 KEV catalog retains the same three older Danfoss entries. Incident dates, counter and editorial No were preserved.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/alerte-vulnerabilite-informatique-installations-refrigeration-202612",
+      "https://unit42.paloaltonetworks.com/europes-refrigeration-systems-attacks/",
+      "https://amp.insurancejournal.com/news/international/2026/12/29/897220.htm",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    ],
+    "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and December 29 queries. Read CERT-FR, Cybermalveillance.gouv.fr, Unit 42 and official CISA JSON directly. Direct Insurance Journal and Danfoss access failed; their indexed report and advisory table were reviewed. Data breaches, exposure estimates and fresh crawl dates were distinguished from refrigeration attacks.",
+    "collectionHealth": "Scheduled run 52389335556 passed build, deployment and health checks. All three datasets report ok and last succeeded December 28 at 21:28:34 UTC, about 16 hours before review; no December 29 observation is yet published. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
   }
 ]
