@@ -6,8 +6,8 @@
   "scope": "worldwide",
   "fingerprintSource": "https://censys.com/blog/frostbitten-in-france-a-danfoss-storeview-internet-exposure-report",
   "status": "ok",
-  "lastAttemptAt": "2027-01-01T18:50:34Z",
-  "lastSuccessAt": "2027-01-01T18:50:34Z",
+  "lastAttemptAt": "2027-01-02T17:23:20Z",
+  "lastSuccessAt": "2027-01-02T17:23:20Z",
   "history": [
     {
       "date": "2026-11-03",
@@ -2915,6 +2915,58 @@
       },
       "honeypotServicesExcluded": 322,
       "finishedAt": "2027-01-01T18:50:53Z",
+      "populationPolicy": "exclude-two-high-multiplicity-ips-2026-11-06",
+      "manuallyExcludedIPs": 2
+    },
+    {
+      "date": "2027-01-02",
+      "collectedAt": "2027-01-02T17:23:20Z",
+      "all": {
+        "total": 4569,
+        "versions": {
+          "SMG09.000.116 (0135)": 0,
+          "SMG09.000.116/118/129 (ambiguous)": 3,
+          "SMG09.000.135 (0176)": 3,
+          "SMG09.000.135 (0179)": 6,
+          "SMG09.000.141": 24,
+          "3.0.12": 8,
+          "3.1.11": 9,
+          "3.2.6": 103,
+          "3.3.0": 69,
+          "4.0.14": 20,
+          "4.1.4": 41,
+          "4.2.4": 53,
+          "4.3.1": 3380,
+          "5.0.19": 30,
+          "5.1.1": 108,
+          "5.3.2": 200,
+          "Unknown/unmapped": 512
+        }
+      },
+      "excludingHoneypots": {
+        "total": 4250,
+        "versions": {
+          "SMG09.000.116 (0135)": 0,
+          "SMG09.000.116/118/129 (ambiguous)": 3,
+          "SMG09.000.135 (0176)": 3,
+          "SMG09.000.135 (0179)": 6,
+          "SMG09.000.141": 24,
+          "3.0.12": 8,
+          "3.1.11": 9,
+          "3.2.6": 103,
+          "3.3.0": 69,
+          "4.0.14": 20,
+          "4.1.4": 41,
+          "4.2.4": 53,
+          "4.3.1": 3245,
+          "5.0.19": 30,
+          "5.1.1": 108,
+          "5.3.2": 200,
+          "Unknown/unmapped": 328
+        }
+      },
+      "honeypotServicesExcluded": 319,
+      "finishedAt": "2027-01-02T17:23:40Z",
       "populationPolicy": "exclude-two-high-multiplicity-ips-2026-11-06",
       "manuallyExcludedIPs": 2
     }
