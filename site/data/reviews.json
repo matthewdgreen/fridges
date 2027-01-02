@@ -1227,5 +1227,22 @@
     ],
     "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and January 1 queries, then traced renewed NoName reporting to official Operation Eastwood material. Read CERT-FR, Cybermalveillance.gouv.fr, CAREL and official CISA JSON directly. Europol’s direct page returned a JavaScript shell; its indexed official announcement was reviewed. Indiatimes and Danfoss direct access failed; their indexed text was reviewed. Older warrants, responsibility claims, new publication dates and actual incident dates were distinguished.",
     "collectionHealth": "Scheduled run 53018910498 passed build, deployment and health checks. All three datasets report ok and last succeeded December 31 at 18:41:34 UTC, about 19 hours before review; no January 1 observation is yet published. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
+  },
+  {
+    "date": "2027-01-02",
+    "checkedAt": "2027-01-02T13:31:31Z",
+    "outcome": "No verified new refrigeration incident, later major wave or material correction found. Refreshed reporting repeats earlier attacks, unverified responsibility claims and CAREL’s previously reviewed exploitation warning. CERT-FR, France’s exposure notice and CAREL’s December 22 revision are unchanged. Danfoss/CISA still describe 5.5.x as planned; the December 31 KEV catalog retains the same CAREL entry and three older Danfoss entries. Incident dates, counter and editorial No were preserved.",
+    "newMajorAttackFound": false,
+    "latestMajorIncidentDate": "2026-11-02",
+    "sources": [
+      "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+      "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/alerte-vulnerabilite-informatique-installations-refrigeration-202612",
+      "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+      "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+    ],
+    "sourceAccess": "Searched English, French and Slovenian reporting with date-bounded and January 2 queries. Read CERT-FR, Cybermalveillance.gouv.fr, CAREL and official CISA JSON directly. Direct Danfoss access failed; its indexed advisory table was checked against CISA. Aggregated claims about NoName suspects were not adopted as evidence of refrigeration attribution. Fresh publication/crawl dates were distinguished from incident dates.",
+    "collectionHealth": "Scheduled run 53183336894 passed build, deployment and health checks. All three datasets report ok and last succeeded January 1 at 18:50:34 UTC, about 19 hours before review; no January 2 observation is yet published. The two-address exclusion policy and December 15 firmware gap are retained. No duplicate collection requests, full-result audit or refrigeration-device access were performed."
   }
 ]
